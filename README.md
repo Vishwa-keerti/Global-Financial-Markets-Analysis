@@ -178,6 +178,6 @@ Global-Financial-Markets-Analysis/
 *For educational and portfolio purposes only. This analysis is not investment advice.*
 ## Author
 
-**Your Name**
+**Vishwa Keerti**
 
 - GitHub: [My GitHub Profile](https://github.com/Vishwa-keerti)
